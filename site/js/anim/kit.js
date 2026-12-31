@@ -341,6 +341,41 @@ export class Kit {
   }
 
   /**
+   * A picture computed from numbers: a canvas redrawn, by a pure function, whenever one of
+   * its actor's `props` changes; tween those to animate it. (x, y) is its top left on the
+   * stage or, with `on`, relative to that cutout's anchor, and it then moves with the cutout
+   * (a screen's picture). Give pw and ph, its size in pixels, to draw coarse, crisp pixels.
+   * Hidden until shown.
+   * @param {Scene} scene
+   * @param {{ x: number; y: number; w: number; h: number; pw?: number; ph?: number; props?: Props; on?: El; z?: number; radius?: number }} o
+   * @param {(ctx: CanvasRenderingContext2D, s: Props, w: number, h: number) => void} draw on a cleared canvas of w × h pixels
+   */
+  canvas(scene, { x, y, w, h, pw = w, ph = h, props = {}, on, z, radius = 0 }, draw) {
+    const c = this.el((on?.idle ?? on)?.el ?? scene.cam.el, 'canvas', 'k-canvas', {
+      left: `${round(x)}px`, top: `${round(y)}px`, width: `${round(w)}px`, height: `${round(h)}px`, borderRadius: `${radius}px`,
+    });
+    if (z != null) c.style.zIndex = String(z);
+    c.width = Math.round(pw);
+    c.height = Math.round(ph);
+    if (pw < w / 2) c.style.imageRendering = 'pixelated';
+    const ctx = /** @type {CanvasRenderingContext2D} */ (c.getContext('2d'));
+    const actor = new El(c, { ...props, opacity: 0 });
+    const names = Object.keys(props);
+    let last = '';
+    actor.extra = (st) => {
+      if (st.opacity <= 0.001) return;
+      const key = `:${names.map((n) => round(st[n], 3)).join()}`;
+      if (key === last) return;
+      last = key;
+      ctx.clearRect(0, 0, c.width, c.height);
+      ctx.save();
+      draw(ctx, st, c.width, c.height);
+      ctx.restore();
+    };
+    return this.actor(actor);
+  }
+
+  /**
    * Paper-flip to another pose of the same cutout.
    * @param {El} e
    * @param {string} name
@@ -692,7 +727,10 @@ export class Kit {
     let last = -1;
     actor.extra = (st) => {
       const off = round((len + 1) * (1 - Math.max(0, Math.min(1, st.draw))), 1);
-      if (off !== last) reveal.setAttribute('stroke-dashoffset', String((last = off)));
+      if (off === last) return;
+      reveal.setAttribute('stroke-dashoffset', String((last = off)));
+      // A round cap would leave a dot where a stroke not drawn yet begins.
+      reveal.style.strokeLinecap = st.draw > 0 ? '' : 'butt';
     };
     actor.path = path;
     return this.actor(actor);
