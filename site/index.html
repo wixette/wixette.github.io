@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>wixette · open source projects</title>
-    <meta name="description" content="Live tiles of wixette&#39;s open source projects: Altair 8800 and TRS-80 simulators, Leibniz&#39;s stepped reckoner and a Jacquard loom in 3D, multi-voice audiobooks, a language for cats and more." />
+    <meta name="description" content="Live tiles of wixette&#39;s open source projects: a GPU you can see inside, simulators of the Altair 8800, TRS-80, CEC-I and AGT-30, Leibniz&#39;s stepped reckoner and a Jacquard loom in 3D, a language for cats and more." />
     <meta name="theme-color" content="#000000" />
     <meta name="color-scheme" content="dark" />
     <link rel="canonical" href="https://wixette.github.io/" />
@@ -15,12 +15,12 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="wixette" />
     <meta property="og:title" content="wixette · open source projects" />
-    <meta property="og:description" content="Live tiles of wixette&#39;s open source projects: Altair 8800 and TRS-80 simulators, Leibniz&#39;s stepped reckoner and a Jacquard loom in 3D, multi-voice audiobooks, a language for cats and more." />
+    <meta property="og:description" content="Live tiles of wixette&#39;s open source projects: a GPU you can see inside, simulators of the Altair 8800, TRS-80, CEC-I and AGT-30, Leibniz&#39;s stepped reckoner and a Jacquard loom in 3D, a language for cats and more." />
     <meta property="og:url" content="https://wixette.github.io/" />
     <meta property="og:image" content="https://wixette.github.io/images/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="The page: the headline Things I build in the open, over its first live tiles, the Altair 8800 and TRS-80 simulators." />
+    <meta property="og:image:alt" content="The page: the headline Things I build in the open, over its first live tiles, Glass GPU and the Altair 8800 simulator." />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="zh_CN" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -41,7 +41,7 @@
     </script>
     <link rel="stylesheet" href="css/fonts.css?v=4259c78eef" />
     <link rel="stylesheet" href="css/site.css?v=13aee09da0" />
-    <link rel="stylesheet" href="css/stage.css?v=2885c54ff7" />
+    <link rel="stylesheet" href="css/stage.css?v=8bb2e74d80" />
     <!-- Every local URL on this page carries its file's content hash (?v=), and so does every
          module the scripts import, through this map. pnpm stamp (tools/stamp.mjs) writes
          them; do not edit them by hand. -->
@@ -50,7 +50,7 @@
       "imports": {
         "./js/about.js": "./js/about.js?v=e995554ed6",
         "./js/anim/ease.js": "./js/anim/ease.js?v=5a95c3afe1",
-        "./js/anim/kit.js": "./js/anim/kit.js?v=ef014f16c8",
+        "./js/anim/kit.js": "./js/anim/kit.js?v=fee0d17c20",
         "./js/anim/load-image.js": "./js/anim/load-image.js?v=cbf9476231",
         "./js/anim/player.js": "./js/anim/player.js?v=e9c75ed98a",
         "./js/anim/rng.js": "./js/anim/rng.js?v=d70bf9c6ae",
@@ -60,19 +60,28 @@
         "./js/focus.js": "./js/focus.js?v=13677ddece",
         "./js/grid-width.js": "./js/grid-width.js?v=3c45214bf3",
         "./js/grid.js": "./js/grid.js?v=94fecd0a71",
-        "./js/hashes.js": "./js/hashes.js?v=d35325fcea",
+        "./js/hashes.js": "./js/hashes.js?v=bbad5754c5",
         "./js/i18n.js": "./js/i18n.js?v=c42a48984a",
         "./js/icons.js": "./js/icons.js?v=142445bcec",
         "./js/layout.js": "./js/layout.js?v=763a89a89b",
         "./js/main.js": "./js/main.js?v=49787022f2",
         "./js/profile.js": "./js/profile.js?v=d8895488ee",
-        "./js/strings.js": "./js/strings.js?v=ebe045594c",
+        "./js/strings.js": "./js/strings.js?v=b48c669462",
         "./js/tiles.js": "./js/tiles.js?v=8a4cfeeb59",
         "./showcases/8800-simulator/assets.js": "./showcases/8800-simulator/assets.js?v=68e060e30a",
         "./showcases/8800-simulator/composition.js": "./showcases/8800-simulator/composition.js?v=bb7cd89c72",
+        "./showcases/agt30-simulator/assets.js": "./showcases/agt30-simulator/assets.js?v=f9af833d7d",
+        "./showcases/agt30-simulator/composition.js": "./showcases/agt30-simulator/composition.js?v=7272542084",
+        "./showcases/agt30-simulator/vectors.js": "./showcases/agt30-simulator/vectors.js?v=99f6fffc3f",
+        "./showcases/cec-i-simulator/assets.js": "./showcases/cec-i-simulator/assets.js?v=3eed6706f1",
+        "./showcases/cec-i-simulator/composition.js": "./showcases/cec-i-simulator/composition.js?v=49de6b7fbc",
+        "./showcases/cec-i-simulator/screens.js": "./showcases/cec-i-simulator/screens.js?v=1327ea687a",
+        "./showcases/glass-gpu/assets.js": "./showcases/glass-gpu/assets.js?v=a504fe83a2",
+        "./showcases/glass-gpu/composition.js": "./showcases/glass-gpu/composition.js?v=a53face637",
+        "./showcases/glass-gpu/gpu.js": "./showcases/glass-gpu/gpu.js?v=9684c880ce",
         "./showcases/huashuo/assets.js": "./showcases/huashuo/assets.js?v=294002dad4",
         "./showcases/huashuo/composition.js": "./showcases/huashuo/composition.js?v=b09917443f",
-        "./showcases/index.js": "./showcases/index.js?v=cdf0499ce5",
+        "./showcases/index.js": "./showcases/index.js?v=a8cad30bfb",
         "./showcases/jacquard-loom-simulator/assets.js": "./showcases/jacquard-loom-simulator/assets.js?v=ec207dfa1d",
         "./showcases/jacquard-loom-simulator/composition.js": "./showcases/jacquard-loom-simulator/composition.js?v=aed787d106",
         "./showcases/leibniz-stepped-reckoner/assets.js": "./showcases/leibniz-stepped-reckoner/assets.js?v=7a47f47b9c",

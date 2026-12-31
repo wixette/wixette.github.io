@@ -102,9 +102,10 @@ the dialog uses a Material 3 dark tonal surface. On top of that:
 
 - **One acid-lime site accent** (`#d4ff3a`) for focus rings, the prompt cursor, the active
   language and links in the dialog.
-- **One accent per project**, chosen from its subject: 8800 electric blue (the Altair's front
-  panel), TRS-80 phosphor cyan, Leibniz brass, Jacquard silk red, Huashuo jade, Meowlang
-  violet, p5.animS p5's pink. The static tile is tinted with it; the playing tile shows the
+- **One accent per project**, chosen from its subject: Glass GPU mint (its running threads),
+  8800 electric blue (the Altair's front panel), Leibniz brass, Jacquard silk red, TRS-80
+  phosphor cyan, CEC-I school-poster orange, AGT-30 the pale blue of its vector tube, Huashuo
+  jade, Meowlang violet, p5.animS p5's pink. The static tile is tinted with it; the playing tile shows the
   animation in its own colours with an accent frame and progress bar.
 - **Headline:** two lines of a fixed height (`--line`, the same in both languages), so
   switching language never moves the grid below it.
@@ -245,6 +246,7 @@ timeline. Compositions call it rather than placing DOM by hand:
 | Idle life | `sway`, `bob`, `boil` (on an inner wrapper, so they never fight the entrances) |
 | Text art | `textArt` (a drawn text image for the current language, fitted into a box), `wipe` (reveals it left to right) |
 | Code text | `caption` (brush letters) and `typer` (monospace typewriter with a cursor), both revealed by `write`; `number` + `count`; `tag` (a paper tag with washi tape), `tiles` + `slap` (ransom-note letters) |
+| Live pictures | `canvas` (a canvas redrawn by a pure function of its actor's `props`, which the timeline tweens; it can sit on a cutout, such as a screen on a laptop) |
 | Pencil | `stroke` + `draw` / `undraw` (SVG paths that draw themselves), `underline`, `ring`, `check`, `doodle` (sparkle, ticks, `?`, `!`) |
 | Particles | `confetti` |
 
@@ -300,8 +302,8 @@ prototype's style guide. The tool:
    specks (alpha under 1%) far from the art; the trim box comes from a thresholded alpha
    mask, and the specks are cleared. WebP quality is 76 for cutouts and text
    (alpha 80) and 74 for backgrounds: sharp at twice a hero tile's size. A whole animation's
-   images come to 0.4–1.1 MB, and the page loads only the current language's text art: about
-   2.9 MB for all five.
+   images come to 0.4–1.3 MB, and the page loads only the current language's text art: about
+   7.4 MB for all ten.
 
 The full-size PNGs are never committed; the WebP files are the published art.
 
@@ -348,7 +350,7 @@ the browser), sets `<html lang>`, the title and the description, and notifies th
 Strings live in `js/strings.js` (the page), `showcases/index.js` (titles, taglines, links)
 and each composition (its text). Tests check that every key has both languages.
 
-Project names in Chinese: Altair 8800 模拟器, TRS-80 模拟器, 莱布尼茨步进计算器, 提花织机模拟器, 话说, 喵语言, p5.animS.
+Project names in Chinese: Glass GPU, Altair 8800 模拟器, 莱布尼茨步进计算器, 提花织机模拟器, TRS-80 模拟器, 中华学习机模拟器, AGT-30 模拟器, 话说, 喵语言, p5.animS.
 
 ## 8. Accessibility
 
