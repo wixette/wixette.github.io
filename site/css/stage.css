@@ -88,6 +88,12 @@
   transform-origin: 50% 50%;
 }
 
+.k-canvas {
+  position: absolute;
+  display: block;
+  transform-origin: 50% 50%;
+}
+
 .k-fallback {
   position: absolute;
   font-family: 'Caveat Brush', 'Kaiti SC', 'STKaiti', 'KaiTi', cursive;

@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "name": "ref",
+      "kind": "ref",
+      "prompt": "A cast and props for a story set in a university computer graphics laboratory around 1970: (1) an invented cartoon lab student: a lanky young man with shaggy curly auburn hair, a big moustache, a brown corduroy jacket over a mustard turtleneck, flared jeans; (2) a large graphics display console of 1968, seen from the front: a tall square light-grey hood with a deep dark recess holding a big square black screen, a blank dark nameplate strip along its top and a row of small knobs under the screen; (3) a small box of six round black dials in two rows of three, on a brown wooden base; (4) an analog calculating machine: a tall light-grey steel cabinet with a three by three grid of round dial meters, plug cables in red, blue and yellow looping between them, and glowing vacuum-style lamps on top; (5) a tall blue-grey magnetic tape drive cabinet with two tape reels behind a window, one reel red; (6) a glowing firefly: a tiny round cute creature with small wings and a brilliantly glowing white-green tail light; (7) a modern silver laptop. No logos, no text."
+    },
+    {
+      "name": "student_dial",
+      "kind": "sprite",
+      "prompt": "the lab student from the model sheet (shaggy curly auburn hair, big moustache, brown corduroy jacket over a mustard turtleneck, flared jeans), full body, standing in three-quarter view facing right, leaning forward with one arm stretched out low in front, his fingers turning a small round black knob, the other hand on his hip, eyes wide with delight. Nothing else in the picture."
+    },
+    {
+      "name": "student_wow",
+      "kind": "sprite",
+      "prompt": "the lab student from the model sheet (shaggy curly auburn hair, big moustache, brown corduroy jacket over a mustard turtleneck, flared jeans), full body, standing facing left, both hands thrown up in amazement, mouth open, hair blown back. Nothing else in the picture."
+    },
+    {
+      "name": "student_cheer",
+      "kind": "sprite",
+      "prompt": "the lab student from the model sheet (shaggy curly auburn hair, big moustache, brown corduroy jacket over a mustard turtleneck, flared jeans), full body, facing front, jumping with both fists in the air and a huge grin. Nothing else in the picture."
+    },
+    {
+      "name": "scope",
+      "kind": "sprite",
+      "prompt": "The large 1968 graphics display console from the model sheet, alone, seen perfectly straight from the front, perfectly symmetrical, not rotated: a tall square light-grey hood, a blank dark nameplate strip along the top, a very large plain square black screen filling most of its front, completely empty, no picture, no reflections, and a row of six small knobs under the screen. No text, no logo."
+    },
+    {
+      "name": "dials",
+      "kind": "sprite",
+      "prompt": "The box of six dials from the model sheet, alone, seen from the front and slightly above: six chunky round black knobs with white pointer marks in two rows of three on a light-grey plate, on a brown wooden base. No text."
+    },
+    {
+      "name": "array",
+      "kind": "sprite",
+      "prompt": "The analog calculating machine from the model sheet, alone, seen straight from the front: a wide light-grey steel cabinet with a three by three grid of round dial meters with red needles, plug cables in red, blue and yellow looping between them, small glowing amber lamps along the top. Friendly and a little whimsical. No numbers, no text."
+    },
+    {
+      "name": "tapes",
+      "kind": "sprite",
+      "prompt": "The tall blue-grey magnetic tape drive cabinet from the model sheet, alone, seen straight from the front: two big tape reels behind a window, one of them red, a loop of brown tape between them, a row of small coloured lamp buttons above. No text."
+    },
+    {
+      "name": "firefly",
+      "kind": "sprite",
+      "prompt": "The glowing firefly from the model sheet, alone, seen from the side, flying to the left: a tiny round cute creature with small transparent wings, a happy determined face, and a brilliantly glowing white-green tail light at its bottom left. Nothing else."
+    },
+    {
+      "name": "laptop",
+      "kind": "sprite",
+      "prompt": "The modern silver laptop from the model sheet, open, seen perfectly straight from the front, symmetrical, not rotated: the screen is a large plain black rectangle, completely empty, no picture, no reflections; the keyboard below it. No logo, no text."
+    },
+    {
+      "name": "bg_lab",
+      "kind": "bg",
+      "prompt": "A university computer laboratory around 1970: a plain pale blue-grey wall, tall light-grey computer racks with rows of small lamps at the far left edge, tall blue-grey tape drive cabinets with round reels at the far right edge, a long pale desk top along the bottom edge. The middle of the wall is plain and calm. No signs, no text."
+    },
+    {
+      "name": "bg_paper",
+      "kind": "bg",
+      "prompt": "Blank cream cold-press watercolor paper with faint fibers, a soft warm vignette, a very faint pale blue engineering graph-paper grid near the edges that fades out in the middle, and a pale blue watercolor wash along the bottom edge."
+    },
+    {
+      "name": "bg_dark",
+      "kind": "bg",
+      "prompt": "A darkened laboratory at night: a very deep blue-black watercolor field, plain and calm in the middle, softly glowing small green and amber lamps of computer racks at the far left and far right edges, a dark desk top along the bottom edge."
+    },
+    {
+      "name": "real.en",
+      "kind": "text",
+      "prompt": "A hand-lettered 1960s-style cartoon title that reads exactly \"Real-time 3D!\" (nothing else), on one line. Chunky bold psychedelic 1960s letters in burnt orange, mustard, teal and cream; the characters \"3D\" are drawn as solid blocks seen in perspective with glowing white-green wire-frame edges. Spell it exactly."
+    },
+    {
+      "name": "real.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「实时三维！」（四个汉字加感叹号，不要其他文字），排成一行。六十年代迷幻海报风格的粗壮字体，颜色用焦橙、芥末黄、青绿色和米白；“三维”两个字画成带透视的立体字，边缘是发光的白绿色线框。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "lines.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"No pixels. Just lines!\" (four words, a full stop and an exclamation mark, nothing else), on two lines: \"No pixels.\" above \"Just lines!\". The first line in chunky blocky letters made of little square pixels in tomato red and mustard, the second line in flowing glowing white-green line letters with thick rounded strokes. Spell it exactly."
+    },
+    {
+      "name": "lines.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「没有像素，只有线条！」（八个汉字、一个逗号和一个感叹号，不要其他文字），排成两行：第一行「没有像素，」第二行「只有线条！」。第一行是由小方块像素拼成的番茄红和芥末黄粗体字，第二行是圆润粗壮、发着白绿色光的线条字。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "spin.en",
+      "kind": "text",
+      "prompt": "A hand-lettered 1960s-style cartoon title that reads exactly \"Give it a spin!\" (four words and an exclamation mark, nothing else), on two lines: \"Give it\" above \"a spin!\". Chunky groovy bold letters in burnt orange, mustard, teal and cream; the dot of the exclamation mark is a round black knob with a white pointer. Spell it exactly."
+    },
+    {
+      "name": "spin.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「来，转一转！」（四个汉字、一个逗号和一个感叹号，不要其他文字），排成一行。六十年代复古风格的粗壮字体，颜色用焦橙、芥末黄、青绿色和米白；感叹号的圆点是一个带白色指针的黑色旋钮。字必须写对，每一笔都要准确。"
+    }
+  ]
+}

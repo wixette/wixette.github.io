@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "name": "ref",
+      "kind": "ref",
+      "prompt": "A cast and props for a story about looking inside a computer chip: (1) an explorer: a young woman engineer with a short black bob haircut, big round glasses, a teal hoodie, dark trousers and white sneakers, holding a big magnifying glass; (2) a thread helper: a small round mint-green creature, like a friendly drop, with stubby arms and legs, two dot eyes and rosy cheeks, wearing a tiny mustard-yellow hard hat; (3) one lone old-fashioned processor painter: a chubby square amber-orange robot made of one single chip with little silver legs along its sides, wearing a painter's beret and holding one small paintbrush; (4) a modern silver laptop, open, with a small square glass window in its palm rest through which four glowing mint-green squares show; (5) a big square computer chip under a clear glass lid: a dark teal board with four large mint-green square tiles in a two by two grid, thin gold legs all round. No logos, no text."
+    },
+    {
+      "name": "explorer_look",
+      "kind": "sprite",
+      "prompt": "the explorer from the model sheet (young woman, short black bob, big round glasses, teal hoodie, dark trousers, white sneakers), full body, standing in three-quarter view facing right, leaning forward with great curiosity and looking through a big round magnifying glass held up in one hand, one eye hugely enlarged by the lens, mouth open in wonder. Nothing else in the picture."
+    },
+    {
+      "name": "explorer_cheer",
+      "kind": "sprite",
+      "prompt": "the explorer from the model sheet (young woman, short black bob, big round glasses, teal hoodie, dark trousers, white sneakers), full body, facing front, jumping for joy with both arms in the air, one hand holding the magnifying glass, a huge grin. Nothing else in the picture."
+    },
+    {
+      "name": "thread_paint",
+      "kind": "sprite",
+      "prompt": "One of the thread helper from the model sheet (a small round mint-green creature with stubby arms and legs, two dot eyes and rosy cheeks, wearing a tiny mustard hard hat), full body, facing right, busily painting in the air with a big paintbrush held in both hands, the brush tip loaded with golden yellow paint, tongue out in concentration. Only one creature, nothing else."
+    },
+    {
+      "name": "thread_wait",
+      "kind": "sprite",
+      "prompt": "One of the thread helper from the model sheet (a small round mint-green creature with stubby arms and legs, two dot eyes and rosy cheeks, wearing a tiny mustard hard hat), but coloured soft blue instead of mint-green because it is waiting, full body, sitting on an upturned paint bucket, leaning its cheek on one hand and holding a small steaming mug, patient and a little bored. Only one creature, nothing else."
+    },
+    {
+      "name": "thread_cheer",
+      "kind": "sprite",
+      "prompt": "One of the thread helper from the model sheet (a small round mint-green creature with stubby arms and legs, two dot eyes and rosy cheeks, wearing a tiny mustard hard hat), full body, facing front, jumping with both stubby arms up and a huge happy grin. Only one creature, nothing else."
+    },
+    {
+      "name": "painter",
+      "kind": "sprite",
+      "prompt": "The lone processor painter from the model sheet (a chubby square amber-orange chip robot with little silver legs along its sides, a painter's beret), full body, facing right, painting one tiny dab with one small paintbrush, sweating and hurrying, sweat drops flying. Nothing else in the picture."
+    },
+    {
+      "name": "laptop",
+      "kind": "sprite",
+      "prompt": "The modern silver laptop from the model sheet, open, seen perfectly straight from the front and slightly above, perfectly symmetrical, not rotated: the screen is a large plain dark navy rectangle, completely empty, no picture, no reflections; below it the keyboard and a trackpad, and in the palm rest to the right of the trackpad a small square glass window through which four glowing mint-green squares in a two by two grid show. No logo, no text."
+    },
+    {
+      "name": "chip",
+      "kind": "sprite",
+      "prompt": "The big square computer chip from the model sheet, alone, seen flat from straight above, perfectly square, not rotated: a dark teal board with thin gold legs all round, four large glowing mint-green square tiles in a two by two grid, and a clear glass lid over it with a few soft white highlights. No text."
+    },
+    {
+      "name": "bg_desk",
+      "kind": "bg",
+      "prompt": "A tidy maker's desk in the evening: a deep teal watercolor wall, softly lighter in the middle, a warm lamp glow and a small potted plant at the far left edge, a shelf with a few books and a small robot toy at the far right edge, a light wooden desk top along the bottom edge. The middle is plain and calm."
+    },
+    {
+      "name": "bg_paper",
+      "kind": "bg",
+      "prompt": "Blank cream cold-press watercolor paper with faint fibers, a soft warm vignette, a pale mint-green watercolor wash along the bottom edge and a few faint pencil doodles of small squares and circuit traces in the corners."
+    },
+    {
+      "name": "bg_glass",
+      "kind": "bg",
+      "prompt": "The inside of a computer chip as a paper diorama: a very dark teal-navy watercolor field, plain and calm in the middle, with thin mint-green and gold circuit traces running along the far left and far right edges and a low skyline of small rounded square blocks along the bottom edge."
+    },
+    {
+      "name": "inside.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"What goes on inside a GPU?\" (six words and a question mark, nothing else), on two lines: \"What goes on\" above \"inside a GPU?\". Chunky playful bold letters in mint green, mustard yellow, tomato red and cream; the letters \"GPU\" look like clear glass blocks with tiny glowing mint squares inside; the question mark is a magnifying glass. Spell it exactly."
+    },
+    {
+      "name": "inside.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「GPU 里面在忙什么？」（英文字母 GPU 加六个汉字“里面在忙什么”和一个问号，不要其他文字），排成两行：第一行「GPU 里面」，第二行「在忙什么？」。粗壮可爱的字体，颜色用薄荷绿、芥末黄、番茄红和米白；GPU 三个字母像透明的玻璃块，里面有小小的发光绿方块；问号画成一个放大镜。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "freeze.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"Freeze!\" (one word and an exclamation mark, nothing else). Very chunky bold letters carved from pale blue ice with frost, small icicles hanging under them and a little snow on top. Spell it exactly."
+    },
+    {
+      "name": "freeze.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「定格！」（两个汉字加感叹号，不要其他文字），排成一行。非常粗壮的字体，像用淡蓝色冰块雕成，字上面有一点积雪，下面挂着小冰柱。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "look.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"Come and look inside!\" (four words and an exclamation mark, nothing else), on two lines: \"Come and\" above \"look inside!\". Chunky playful bold letters, each in a different paper color, mint green, mustard, tomato red, ultramarine; the two letters O in \"look\" are the round lenses of a pair of glasses. Spell it exactly."
+    },
+    {
+      "name": "look.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「快进来看看！」（五个汉字加感叹号，不要其他文字），排成一行。粗壮可爱的字体，每个字是不同颜色的剪纸：薄荷绿、芥末黄、番茄红、群青蓝；最后一个“看”字旁边画一副圆眼镜。字必须写对，每一笔都要准确。"
+    }
+  ]
+}

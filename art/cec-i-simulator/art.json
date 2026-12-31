@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "name": "ref",
+      "kind": "ref",
+      "prompt": "A cast and props for a story set in a Chinese primary school's computer room in 1987: (1) a ten-year-old Chinese schoolgirl with two short braids, a red neckerchief, a white shirt, a blue skirt and soft cloth slippers; (2) a ten-year-old Chinese schoolboy with a crew cut, a red neckerchief, a blue-and-white striped sports jacket, blue trousers and soft cloth slippers; (3) a home computer of 1987 built into one box with its keyboard, seen from the front and slightly above: a wide wedge-shaped cream case, a slotted grille at the top left, rows of pinkish-beige keys, a row of five separate function keys above them, a small blue-and-white nameplate with red, green and blue diagonal stripes at the top right, and at the right a diamond-shaped pad of four triangular arrow keys; (4) a 1980s colour television set in a grey plastic case: a rounded screen at the left, two round knobs and a small speaker grille on a dark panel at the right; (5) two long black memory chips with silver legs; (6) a pair of soft cloth slippers; (7) a modern silver laptop. No logos, no text."
+    },
+    {
+      "name": "girl_run",
+      "kind": "sprite",
+      "prompt": "the schoolgirl from the model sheet (two short braids, red neckerchief, white shirt, blue skirt, cloth slippers), full body, running to the right in excitement in her soft cloth slippers, one slipper half flying off, a schoolbag bouncing on her back, a huge smile. Nothing else in the picture."
+    },
+    {
+      "name": "girl_type",
+      "kind": "sprite",
+      "prompt": "the schoolgirl from the model sheet (two short braids, red neckerchief, white shirt, blue skirt, cloth slippers), full body, standing in three-quarter view facing right, leaning forward with both hands held out low in front as if typing on a keyboard just out of the picture, eyes shining. Only the girl, nothing else."
+    },
+    {
+      "name": "girl_wow",
+      "kind": "sprite",
+      "prompt": "the schoolgirl from the model sheet (two short braids, red neckerchief, white shirt, blue skirt, cloth slippers), full body, standing facing left, both hands on her cheeks, mouth open in amazement, eyes sparkling. Nothing else in the picture."
+    },
+    {
+      "name": "boy_point",
+      "kind": "sprite",
+      "prompt": "the schoolboy from the model sheet (crew cut, red neckerchief, striped blue-and-white sports jacket, blue trousers, cloth slippers), full body, standing facing left, pointing excitedly to the left with one arm stretched out, laughing. Nothing else in the picture."
+    },
+    {
+      "name": "boy_cheer",
+      "kind": "sprite",
+      "prompt": "the schoolboy from the model sheet (crew cut, red neckerchief, striped blue-and-white sports jacket, blue trousers, cloth slippers), full body, facing front, jumping with both fists in the air and a huge grin. Nothing else in the picture."
+    },
+    {
+      "name": "cec",
+      "kind": "sprite",
+      "prompt": "The 1987 home computer from the model sheet, alone, seen straight from the front and slightly above, not rotated: the wide wedge-shaped cream case with a slotted grille at the top left, rows of pinkish-beige keys, five separate function keys in a row above them, a small blue-and-white nameplate with red, green and blue diagonal stripes at the top right, and the diamond-shaped pad of four triangular arrow keys at the right. All keys blank. No text, no logo."
+    },
+    {
+      "name": "tv",
+      "kind": "sprite",
+      "prompt": "The 1980s grey television set from the model sheet, alone, seen perfectly straight from the front, not rotated: a large slightly rounded rectangular screen at the left, of very dark charcoal green glass, completely empty, no picture, no text, no reflections; a dark control panel with two round knobs and a small speaker grille at the right. No aerial, no logo, no text."
+    },
+    {
+      "name": "chips",
+      "kind": "sprite",
+      "prompt": "The two long black memory chips from the model sheet, alone, seen flat from straight above, side by side and upright, each a long black rectangle with a row of silver legs along both long sides and a small notch at the top, with a warm golden glow around them. No text, no labels."
+    },
+    {
+      "name": "slippers",
+      "kind": "sprite",
+      "prompt": "The pair of soft cloth slippers from the model sheet, alone, side by side, seen from the front and slightly above, blue with a small red flower. Nothing else."
+    },
+    {
+      "name": "laptop",
+      "kind": "sprite",
+      "prompt": "The modern silver laptop from the model sheet, open, seen from the front, its screen showing a small 3D picture of the cream 1987 home computer with the grey television behind it on a dark blue background. No logo, no readable text."
+    },
+    {
+      "name": "bg_class",
+      "kind": "bg",
+      "prompt": "An empty Chinese primary school classroom in 1987: a plain wall, pale cream above and painted pale green below as in old schools, a big window with soft sunlight and long curtains at the far left edge, a wooden door half open at the far right edge, and one long bare wooden desk top along the bottom edge with nothing on it. The middle of the wall is plain and calm. No computers, no screens, no electronics, no signs, no posters, no text."
+    },
+    {
+      "name": "bg_paper",
+      "kind": "bg",
+      "prompt": "Blank cream cold-press watercolor paper printed with a very faint pale red practice grid of large squares like a Chinese handwriting exercise book, fading out completely in the middle, a soft warm vignette, and a pale blue watercolor wash along the bottom edge. No characters, no text."
+    },
+    {
+      "name": "bg_now",
+      "kind": "bg",
+      "prompt": "A cosy room at dusk today: a deep indigo watercolor wall with a soft warm orange glow from the left edge, a small potted plant and a shelf with toys at the far right edge, a light wooden desk top along the bottom edge. The middle is plain and calm."
+    },
+    {
+      "name": "class.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"Computer class!\" (two words and an exclamation mark, nothing else), on two lines: \"Computer\" above \"class!\". Chunky playful bold letters in tomato red, ultramarine, mustard and cream; the dot of the exclamation mark is a small brass school bell. Spell it exactly."
+    },
+    {
+      "name": "class.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「上机课！」（三个汉字加感叹号，不要其他文字），排成一行。粗壮可爱的八十年代美术字，颜色用番茄红、群青蓝和芥末黄，感叹号的圆点是一个小小的黄铜上课铃。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "chinese.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"Chinese, built in!\" (three words, a comma and an exclamation mark, nothing else), on two lines: \"Chinese,\" above \"built in!\". Chunky playful bold letters, each in a different paper color, tomato red, ultramarine, mustard and teal, with little square pixels along their edges; every letter is a normal, complete, clearly readable letter, both letters i have their dots; the words \"built in!\" stand on top of a long flat black memory chip with silver legs, like a tray under them. Spell it exactly."
+    },
+    {
+      "name": "chinese.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「汉字，装在芯片里！」（七个汉字、一个逗号和一个感叹号，不要其他文字），排成两行：第一行「汉字，」第二行「装在芯片里！」。粗壮可爱的字体，每个字是不同颜色的剪纸，边缘带一点像素方块；“汉字”两个字下面垫着一块带银色引脚的黑色芯片。字必须写对，每一笔都要准确。"
+    },
+    {
+      "name": "back.en",
+      "kind": "text",
+      "prompt": "A hand-lettered cartoon title that reads exactly \"Back to 1987!\" (two words, the number 1987 and an exclamation mark, nothing else), on two lines: \"Back to\" above \"1987!\". Chunky playful bold letters, each in a different paper color, tomato red, ultramarine, mustard, teal; the number 1987 looks like big glowing pixels on an old television. Spell it exactly."
+    },
+    {
+      "name": "back.zh",
+      "kind": "text",
+      "prompt": "一个手绘卡通标题，文字必须准确为「再上一节机房课！」（七个汉字加感叹号，不要其他文字），排成两行：第一行「再上一节」，第二行「机房课！」。粗壮可爱的字体，每个字是不同颜色的剪纸：番茄红、群青蓝、芥末黄、青绿色，感叹号的圆点是一个小小的上课铃。字必须写对，每一笔都要准确。"
+    }
+  ]
+}
